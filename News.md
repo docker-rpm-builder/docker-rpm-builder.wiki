@@ -1,4 +1,12 @@
+# New Repositories!
+
+New repositories are available on packagecloud. The others will be discontinued. Just check the main [README](https://github.com/alanfranz/docker-rpm-builder/blob/v1/README.md)
+
 # Releases
+
+## 1.14
+ * Fix: a small glitch with base64 decoding inside the container
+ * Fix: don't spawn an interactive shell if something bad happens when fetching dependencies
 
 ## 1.8
 
