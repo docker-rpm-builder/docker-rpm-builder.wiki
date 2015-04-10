@@ -1,3 +1,7 @@
+# 10 Apr 2015: Debian and Ubuntu repositories
+
+Beyond Centos & Fedora, now you can download docker-rpm-builder straight from an apt repository. Check the main [README](https://github.com/alanfranz/docker-rpm-builder/blob/v1/README.md).
+
 # New Repositories!
 
 New repositories are available on packagecloud. The others will be discontinued. Just check the main [README](https://github.com/alanfranz/docker-rpm-builder/blob/v1/README.md)
