@@ -1,3 +1,7 @@
+# 27 Apr 2015: Repositories will change again
+
+I'm currently unsatisfied with something about the current way to host packages, both for Apt and Yum; repositories will change again soon. Stay tuned.
+
 # 10 Apr 2015: Debian and Ubuntu repositories
 
 Beyond Centos & Fedora, now you can download docker-rpm-builder straight from an apt repository. Check the main [README](https://github.com/alanfranz/docker-rpm-builder/blob/v1/README.md).
