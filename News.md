@@ -1,3 +1,10 @@
+## 14 May 2015: docker-rpm-builder v1.20
+
+Changes:
+- better support for sources downloading that doesn't rely on the host's spectool
+- .spec file, when using a spectemplate, is not written to the source directory anymore
+- source directory and specfiles are mounted readonly inside the container to prevent potential changes from inside the build environment.
+
 ## 14 May 2015: new repositories
 
 I think I've found a solutions for repository hosting that can satisfy me. The new URLs are live now.
