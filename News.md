@@ -1,3 +1,9 @@
+## 15 May 2015: docker-rpm-builder v1.21
+- small fix: output a proper warning if somebody is using older repositories.
+
+This version will be the last that shall be published to packagecloud; refer to the new repositories
+from now on.
+
 ## 14 May 2015: docker-rpm-builder v1.20
 
 Changes:
