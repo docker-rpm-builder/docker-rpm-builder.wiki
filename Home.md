@@ -1,1 +1,1 @@
-[News](News)
+[All the latest news!](News)
