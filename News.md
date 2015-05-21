@@ -1,3 +1,8 @@
+## 21 May 2015: docker-rpm-builder v1.22
+**this update is availabe on a9f.eu only! update your repositories!**
+- fix: look for rpmbuild path inside the container
+- fix: make sure we use a consistent charset when writing the temporary specfile after spectemplate interpolation
+
 ## 15 May 2015: docker-rpm-builder v1.21
 - small fix: output a proper warning if somebody is using older repositories.
 
