@@ -1,3 +1,7 @@
+## 22 Sep 2015: docker-rpm-builder v1.23
+- This release supports and requires docker 1.8, which is available at a different repository. Please check again the install pages for your distribution and make sure to update. The new package is named *docker-engine*.
+- Fedora: I won't support beta releases nor rawhide anymore. The rapid development of such distributions makes it very easy to fail builds when there's nothing inherently wrong in my software. If you're running such bleeding edge distros, please consider following the instructions to install from source.
+
 ## 21 May 2015: docker-rpm-builder v1.22
 **this update is available on a9f.eu only! update your repositories!**
 - fix: look for rpmbuild path inside the container
