@@ -1,3 +1,12 @@
+## 3 Feb 2016: docker-rpm-builder v1.24
+- only available via packages or via git source. No releases will be done on pypi anymore.
+- supports OSX. Currently tested on El Capitan via docker-machine only.
+- general refactor and cleanup: code should be far easier to understand now.
+- removed all bash-based testing code.
+- automated testing of the package for all target host distributions via Vagrant, for more reliable packaging
+- packaging is now done in a more consistent fashion, via fpm-within-docker.
+- updated docs.
+
 ## 13 Nov 2015: change in the release procedure
 - My build/release system for docker-rpm-builder is driving me a bit crazy, and will change soon.
  I won't release the tool anymore on pypi.python.org, if you like to install from source you'll
