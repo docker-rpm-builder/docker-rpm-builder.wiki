@@ -1,3 +1,8 @@
+## 13 Feb 2016: docker-rpm-builder v1.25
+- Fixed a build issue that would lead to unsigned rpm packages
+- Fixed an issue with debug mode
+- added the genspec command to resolve a spectemplate; useful for build-time caching.
+
 ## 3 Feb 2016: docker-rpm-builder v1.24
 - only available via packages or via git source. No releases will be done on pypi anymore.
 - supports OSX. Currently tested on El Capitan via docker-machine only.
