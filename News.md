@@ -1,3 +1,12 @@
+## 28 Feb 2016: docker-rpm-builder v1.26
+- Some documentation cleanup, clarify requirements and support for different host distros
+- Try working properly (source install) even in deeply nested directories
+- Unofficially support 32 bit images in our test suite
+- Workaround docker 1.10 ```run --rm``` header issues
+- Use ```rpmsign``` instead of ```rpmbuild --sign``` to sign packages; this seems to be more forward-compatibile, 
+  as the latter option is deprecated and already had issues on modern Fedoras guests
+- Support preserving containers used for the build, with a dedicated flag; useful for debugging purposes.
+
 ## 13 Feb 2016: docker-rpm-builder v1.25
 - Fixed a build issue that would lead to unsigned rpm packages
 - Fixed an issue with debug mode
