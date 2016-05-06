@@ -1,3 +1,6 @@
+## 6 May 2016: docker-rpm-builder v1.28
+- Fix an issue with additional docker options being escaped while they shouldn't.
+
 ## 3 May 2016: docker-rpm-builder v1.27
 - Supports overlay for %{_sourcedir} if enabled in kernel - allows modifications of source directory that aren't propagated to the host filesystem.
 - Can pass a ```--env=RPMBUILD_EXTRA_OPTIONS=...``` via additional docker options, such env will be interpreted and passed to rpmbuild inside the container for further customization.
