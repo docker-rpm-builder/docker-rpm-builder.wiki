@@ -1,3 +1,9 @@
+## 01 Aug 2016: docker-rpm-builder v1.32
+- Fedora 24 and docker 1.12 support.
+
+## 13 May 2016: docker-rpm-builder v1.31
+- Definitive solution for the additional docker options issue.
+
 ## 6 May 2016: docker-rpm-builder v1.28
 - Fix an issue with additional docker options being escaped while they shouldn't.
 
